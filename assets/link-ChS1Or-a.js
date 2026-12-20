@@ -1,0 +1,1 @@
+async function e(e,t){if(!e)throw Error();let n=0,r=``,i=new TextDecoder;for await(let a of e){if(n+=a.byteLength,n>t)throw Error();r+=i.decode(a,{stream:!0})}return r+i.decode()}export{e as bounded};
